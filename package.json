@@ -15,7 +15,7 @@
     "@ls-lint/ls-lint": "2.3.2",
     "@vitest/coverage-v8": "5.1.2",
     "alien-deepsignals": "0.4.3",
-    "arktype": "2.2.10",
+    "arktype": "3.0.6",
     "es-toolkit": "1.53.2",
     "eslint": "10.16.0",
     "eslint-config-escapace": "5.20.4",
